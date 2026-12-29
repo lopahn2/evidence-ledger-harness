@@ -1,0 +1,9 @@
+{
+  "name": "evidence-ledger-harness",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "The Claude Code CLI, pinned, as the model loop of the Evidence Ledger harness",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "2.1.332"
+  }
+}

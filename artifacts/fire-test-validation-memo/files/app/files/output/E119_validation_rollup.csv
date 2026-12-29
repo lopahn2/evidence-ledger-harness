@@ -1,0 +1,23 @@
+quantity,value,unit,basis
+initial_ambient,21.0,degC,run row t=0 min; RBFMT-25-0918 3.4
+S_single_point_crossing_exact,130.94,min,interp T_unexposed_max_C = 202.0 degC
+S_single_point_crossing,131,min,nearest minute
+run_mean_criterion_crossing_exact,176.1,min,interp T_unexposed_avg_C = 160.0 degC
+run_mean_criterion_crossing,176,min,nearest minute
+D_certified_single_point,118,min,RBFMT-25-0918 5.3
+test_mean_criterion,163,min,RBFMT-25-0918 5.1
+E_equals_S_minus_D,13.0,min,signed
+acceptance_criterion_10pct_of_D,11.8,min,Validation Procedure rev 2 5
+u_num,4,min,firm default per Validation Procedure rev 2 section 4
+u_inp,6,min,firm default per Validation Procedure rev 2 section 4
+u_exp,5,min,firm default per Validation Procedure rev 2 section 4
+u_val_RSS,8.77,min,sqrt(77 min^2)
+u_val_reported,9,min,whole minutes per 4
+largest_S_clearing_criterion,129.8,min,D + 0.10 D
+smallest_S_clearing_criterion,106.2,min,D - 0.10 D
+largest_S_within_u_val,127.0,min,D + 9 min
+separation_test,45,min,163 min - 118 min
+separation_run,45,min,176 min - 131 min
+excess_over_mean_test,85,degC,181 degC - approx 96 degC
+excess_over_mean_run,91.2,degC,181 degC - run mean rise at 130.94 min
+client_amended_value_not_adopted,129,min,Rennert 10/09/2025; inadmissible per Procedure 6
